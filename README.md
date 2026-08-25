@@ -1,2 +1,2 @@
-# yanfelipee.Github.io
-Rm 8:36
+Olá! Sou o Yan.
+O tempo não resolve nada, ele só piora aquilo que não foi resolvido.
